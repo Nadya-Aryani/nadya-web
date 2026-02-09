@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="id" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Nadya Aryani Ramadhani</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&amp;family=Playfair+Display:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    
+    * {
+      font-family: 'Quicksand', sans-serif;
+    }
+    
+    .font-display {
+      font-family: 'Playfair Display', serif;
+    }
+    
+    html {
+      scroll-behavior: smooth;
+    }
+    
+    .gradient-bg {
+      background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 50%, #e9d5ff 100%);
+    }
+    
+    .card-hover {
+      transition: all 0.3s ease;
+    }
+    
+    .card-hover:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px rgba(139, 92, 246, 0.15);
+    }
+    
+    .nav-link {
+      position: relative;
+    }
+    
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: -2px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, #a78bfa, #c4b5fd);
+      transition: width 0.3s ease;
+    }
+    
+    .nav-link:hover::after {
+      width: 100%;
+    }
+    
+    .music-note {
+      animation: float 3s ease-in-out infinite;
+    }
+    
+    .music-note:nth-child(2) {
+      animation-delay: 0.5s;
+    }
+    
+    .music-note:nth-child(3) {
+      animation-delay: 1s;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+    
+    .fade-in {
+      animation: fadeIn 0.8s ease-out;
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .skill-bar {
+      background: linear-gradient(90deg, #a78bfa 0%, #c4b5fd 100%);
+      border-radius: 9999px;
+      height: 8px;
+      transition: width 1s ease-out;
+    }
+    
+    .timeline-line {
+      background: linear-gradient(180deg, #c4b5fd 0%, #e9d5ff 100%);
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full gradient-bg">
+  <div id="app-wrapper" class="w-full h-full overflow-auto"><!-- Navigation -->
+   <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 backdrop-blur-md bg-white/70 border-b border-purple-100">
+    <div class="max-w-6xl mx-auto px-6 py-4">
+     <div class="flex items-center justify-between"><a href="#home" class="font-display text-xl font-semibold text-purple-700"> ✨ Nadya </a>
+      <div class="hidden md:flex items-center gap-8"><a href="#home" class="nav-link text-purple-600 hover:text-purple-800 font-medium">Home</a> <a href="#about" class="nav-link text-purple-600 hover:text-purple-800 font-medium">About</a> <a href="#skills" class="nav-link text-purple-600 hover:text-purple-800 font-medium">Skills</a> <a href="#education" class="nav-link text-purple-600 hover:text-purple-800 font-medium">Education</a> <a href="#portfolio" class="nav-link text-purple-600 hover:text-purple-800 font-medium">Portfolio</a> <a href="#contact" class="nav-link text-purple-600 hover:text-purple-800 font-medium">Contact</a>
+      </div><button id="mobile-menu-btn" class="md:hidden text-purple-600 p-2">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+       </svg></button>
+     </div><!-- Mobile Menu -->
+     <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4 border-t border-purple-100 pt-4">
+      <div class="flex flex-col gap-4"><a href="#home" class="text-purple-600 hover:text-purple-800 font-medium">Home</a> <a href="#about" class="text-purple-600 hover:text-purple-800 font-medium">About</a> <a href="#skills" class="text-purple-600 hover:text-purple-800 font-medium">Skills</a> <a href="#education" class="text-purple-600 hover:text-purple-800 font-medium">Education</a> <a href="#portfolio" class="text-purple-600 hover:text-purple-800 font-medium">Portfolio</a> <a href="#contact" class="text-purple-600 hover:text-purple-800 font-medium">Contact</a>
+      </div>
+     </div>
+    </div>
+   </nav><!-- Hero Section -->
+   <section id="home" class="min-h-screen flex items-center justify-center pt-20 px-6">
+    <div class="max-w-4xl mx-auto text-center fade-in"><!-- Decorative Music Notes -->
+     <div class="flex justify-center gap-4 mb-6"><span class="music-note text-4xl opacity-60">🎵</span> <span class="music-note text-3xl opacity-40">🎶</span> <span class="music-note text-4xl opacity-60">🎵</span>
+     </div><!-- Profile Circle -->
+     <div class="w-36 h-36 mx-auto mb-8 rounded-full bg-gradient-to-br from-purple-200 to-purple-300 flex items-center justify-center shadow-lg shadow-purple-200/50"><span class="text-6xl">👩‍🎓</span>
+     </div>
+     <p class="text-purple-400 font-medium tracking-wider uppercase text-sm mb-3">Welcome to my portfolio</p>
+     <h1 id="hero-name" class="font-display text-4xl md:text-6xl font-semibold text-purple-800 mb-4">Nadya Aryani Ramadhani</h1>
+     <p id="hero-title" class="text-xl md:text-2xl text-purple-500 font-light mb-8">Pelajar dengan Minat Seni Musik</p>
+     <div class="flex flex-col sm:flex-row gap-4 justify-center"><a href="#about" class="px-8 py-3 bg-gradient-to-r from-purple-500 to-purple-400 text-white rounded-full font-medium shadow-lg shadow-purple-300/50 hover:shadow-purple-400/50 transition-all hover:scale-105"> Kenali Saya </a> <a href="#contact" class="px-8 py-3 border-2 border-purple-300 text-purple-600 rounded-full font-medium hover:bg-purple-50 transition-all"> Hubungi Saya </a>
+     </div><!-- Scroll Indicator -->
+     <div class="mt-16 animate-bounce">
+      <svg class="w-6 h-6 mx-auto text-purple-400" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+      </svg>
+     </div>
+    </div>
+   </section><!-- About Section -->
+   <section id="about" class="py-20 px-6">
+    <div class="max-w-4xl mx-auto">
+     <div class="text-center mb-12"><span class="text-purple-400 font-medium tracking-wider uppercase text-sm">Tentang Saya</span>
+      <h2 class="font-display text-3xl md:text-4xl font-semibold text-purple-800 mt-2">About Me</h2>
+      <div class="w-20 h-1 bg-gradient-to-r from-purple-400 to-purple-300 mx-auto mt-4 rounded-full"></div>
+     </div>
+     <div class="bg-white/60 backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-xl shadow-purple-100/50 border border-purple-100">
+      <div class="flex flex-col md:flex-row gap-8 items-center">
+       <div class="w-48 h-48 flex-shrink-0 rounded-2xl bg-gradient-to-br from-purple-100 to-purple-200 flex items-center justify-center"><span class="text-7xl">🎼</span>
+       </div>
+       <div>
+        <h3 class="font-display text-2xl font-semibold text-purple-800 mb-4">Halo! 👋</h3>
+        <p id="about-text" class="text-purple-600 leading-relaxed text-lg">Saya adalah seorang pelajar yang memiliki minat dalam bidang seni musik. Website portofolio ini dibuat sebagai media untuk memperkenalkan diri, menampilkan pengalaman belajar, serta mendokumentasikan proses pengembangan diri saya di bidang tersebut.</p>
+        <div class="mt-6 flex flex-wrap gap-3"><span class="px-4 py-2 bg-purple-100 text-purple-600 rounded-full text-sm font-medium">🎵 Seni Musik</span> <span class="px-4 py-2 bg-purple-100 text-purple-600 rounded-full text-sm font-medium">📚 Pelajar SMA</span> <span class="px-4 py-2 bg-purple-100 text-purple-600 rounded-full text-sm font-medium">✨ Kreatif</span>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Skills Section -->
+   <section id="skills" class="py-20 px-6 bg-white/30">
+    <div class="max-w-4xl mx-auto">
+     <div class="text-center mb-12"><span class="text-purple-400 font-medium tracking-wider uppercase text-sm">Kemampuan</span>
+      <h2 class="font-display text-3xl md:text-4xl font-semibold text-purple-800 mt-2">Skills</h2>
+      <div class="w-20 h-1 bg-gradient-to-r from-purple-400 to-purple-300 mx-auto mt-4 rounded-full"></div>
+     </div>
+     <div class="grid md:grid-cols-2 gap-6"><!-- Soft Skills -->
+      <div class="bg-white/70 backdrop-blur-sm rounded-2xl p-6 shadow-lg shadow-purple-100/30 border border-purple-100 card-hover">
+       <h3 class="font-display text-xl font-semibold text-purple-800 mb-6 flex items-center gap-2"><span class="text-2xl">💫</span> Soft Skills</h3>
+       <div class="space-y-5">
+        <div>
+         <div class="flex justify-between mb-2"><span class="text-purple-600 font-medium">Disiplin &amp; Tanggung Jawab</span> <span class="text-purple-400 text-sm">85%</span>
+         </div>
+         <div class="bg-purple-100 rounded-full h-2">
+          <div class="skill-bar" style="width: 85%"></div>
+         </div>
+        </div>
+        <div>
+         <div class="flex justify-between mb-2"><span class="text-purple-600 font-medium">Kemampuan Belajar</span> <span class="text-purple-400 text-sm">90%</span>
+         </div>
+         <div class="bg-purple-100 rounded-full h-2">
+          <div class="skill-bar" style="width: 90%"></div>
+         </div>
+        </div>
+        <div>
+         <div class="flex justify-between mb-2"><span class="text-purple-600 font-medium">Kerja Sama Tim</span> <span class="text-purple-400 text-sm">80%</span>
+         </div>
+         <div class="bg-purple-100 rounded-full h-2">
+          <div class="skill-bar" style="width: 80%"></div>
+         </div>
+        </div>
+        <div>
+         <div class="flex justify-between mb-2"><span class="text-purple-600 font-medium">Komunikasi</span> <span class="text-purple-400 text-sm">75%</span>
+         </div>
+         <div class="bg-purple-100 rounded-full h-2">
+          <div class="skill-bar" style="width: 75%"></div>
+         </div>
+        </div>
+       </div>
+      </div><!-- Tools -->
+      <div class="bg-white/70 backdrop-blur-sm rounded-2xl p-6 shadow-lg shadow-purple-100/30 border border-purple-100 card-hover">
+       <h3 class="font-display text-xl font-semibold text-purple-800 mb-6 flex items-center gap-2"><span class="text-2xl">🛠️</span> Tools &amp; Software</h3>
+       <div class="grid grid-cols-1 gap-4">
+        <div class="flex items-center gap-4 p-4 bg-purple-50 rounded-xl">
+         <div class="w-12 h-12 bg-gradient-to-br from-purple-400 to-purple-300 rounded-xl flex items-center justify-center text-white text-xl">
+          🎨
+         </div>
+         <div>
+          <p class="font-semibold text-purple-800">Canva</p>
+          <p class="text-purple-400 text-sm">Design &amp; Presentation</p>
+         </div>
+        </div>
+        <div class="flex items-center gap-4 p-4 bg-purple-50 rounded-xl">
+         <div class="w-12 h-12 bg-gradient-to-br from-purple-400 to-purple-300 rounded-xl flex items-center justify-center text-white text-xl">
+          📝
+         </div>
+         <div>
+          <p class="font-semibold text-purple-800">Microsoft Word</p>
+          <p class="text-purple-400 text-sm">Document Processing</p>
+         </div>
+        </div>
+        <div class="flex items-center gap-4 p-4 bg-purple-50 rounded-xl">
+         <div class="w-12 h-12 bg-gradient-to-br from-purple-400 to-purple-300 rounded-xl flex items-center justify-center text-white text-xl">
+          📄
+         </div>
+         <div>
+          <p class="font-semibold text-purple-800">Google Docs</p>
+          <p class="text-purple-400 text-sm">Collaborative Writing</p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Education Section -->
+   <section id="education" class="py-20 px-6">
+    <div class="max-w-4xl mx-auto">
+     <div class="text-center mb-12"><span class="text-purple-400 font-medium tracking-wider uppercase text-sm">Riwayat Pendidikan</span>
+      <h2 class="font-display text-3xl md:text-4xl font-semibold text-purple-800 mt-2">Education</h2>
+      <div class="w-20 h-1 bg-gradient-to-r from-purple-400 to-purple-300 mx-auto mt-4 rounded-full"></div>
+     </div>
+     <div class="relative"><!-- Timeline Line -->
+      <div class="absolute left-8 md:left-1/2 top-0 bottom-0 w-0.5 timeline-line transform md:-translate-x-1/2"></div><!-- Timeline Items -->
+      <div class="space-y-8"><!-- SMA -->
+       <div class="relative flex items-center md:justify-center">
+        <div class="absolute left-8 md:left-1/2 w-4 h-4 bg-purple-500 rounded-full transform -translate-x-1/2 ring-4 ring-purple-200"></div>
+        <div class="ml-16 md:ml-0 md:w-5/12 md:mr-auto md:pr-8">
+         <div class="bg-white/70 backdrop-blur-sm rounded-2xl p-6 shadow-lg shadow-purple-100/30 border border-purple-100 card-hover"><span class="text-purple-400 text-sm font-medium">2024 - Sekarang</span>
+          <h3 class="font-display text-xl font-semibold text-purple-800 mt-2">SMA Negeri 1 Subang</h3>
+          <p class="text-purple-500 mt-2">Sekolah Menengah Atas</p>
+          <div class="mt-3 flex items-center gap-2"><span class="text-2xl">🎓</span> <span class="text-purple-400 text-sm">Sedang Menempuh</span>
+          </div>
+         </div>
+        </div>
+       </div><!-- SMP -->
+       <div class="relative flex items-center md:justify-center">
+        <div class="absolute left-8 md:left-1/2 w-4 h-4 bg-purple-400 rounded-full transform -translate-x-1/2 ring-4 ring-purple-200"></div>
+        <div class="ml-16 md:ml-0 md:w-5/12 md:ml-auto md:pl-8">
+         <div class="bg-white/70 backdrop-blur-sm rounded-2xl p-6 shadow-lg shadow-purple-100/30 border border-purple-100 card-hover"><span class="text-purple-400 text-sm font-medium">2021 - 2024</span>
+          <h3 class="font-display text-xl font-semibold text-purple-800 mt-2">SMP IT Al-Majid</h3>
+          <p class="text-purple-500 mt-2">Sekolah Menengah Pertama</p>
+          <div class="mt-3 flex items-center gap-2"><span class="text-2xl">✅</span> <span class="text-purple-400 text-sm">Lulus</span>
+          </div>
+         </div>
+        </div>
+       </div><!-- SD -->
+       <div class="relative flex items-center md:justify-center">
+        <div class="absolute left-8 md:left-1/2 w-4 h-4 bg-purple-300 rounded-full transform -translate-x-1/2 ring-4 ring-purple-200"></div>
+        <div class="ml-16 md:ml-0 md:w-5/12 md:mr-auto md:pr-8">
+         <div class="bg-white/70 backdrop-blur-sm rounded-2xl p-6 shadow-lg shadow-purple-100/30 border border-purple-100 card-hover"><span class="text-purple-400 text-sm font-medium">2015 - 2021</span>
+          <h3 class="font-display text-xl font-semibold text-purple-800 mt-2">SD PIT Bhaskara</h3>
+          <p class="text-purple-500 mt-2">Sekolah Dasar</p>
+          <div class="mt-3 flex items-center gap-2"><span class="text-2xl">✅</span> <span class="text-purple-400 text-sm">Lulus</span>
+          </div>
+         </div>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Portfolio Section -->
+   <section id="portfolio" class="py-20 px-6 bg-white/30">
+    <div class="max-w-4xl mx-auto">
+     <div class="text-center mb-12"><span class="text-purple-400 font-medium tracking-wider uppercase text-sm">Pengalaman &amp; Proyek</span>
+      <h2 class="font-display text-3xl md:text-4xl font-semibold text-purple-800 mt-2">Portfolio</h2>
+      <div class="w-20 h-1 bg-gradient-to-r from-purple-400 to-purple-300 mx-auto mt-4 rounded-full"></div>
+     </div>
+     <div class="grid md:grid-cols-2 gap-6"><!-- Project 1 -->
+      <div class="bg-white/70 backdrop-blur-sm rounded-2xl overflow-hidden shadow-lg shadow-purple-100/30 border border-purple-100 card-hover">
+       <div class="h-40 bg-gradient-to-br from-purple-200 to-purple-300 flex items-center justify-center"><span class="text-6xl">💻</span>
+       </div>
+       <div class="p-6"><span class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-xs font-medium">2025-2026</span>
+        <h3 class="font-display text-xl font-semibold text-purple-800 mt-3">Tugas Sekolah Berbasis Digital</h3>
+        <p class="text-purple-500 mt-2 text-sm">Mengerjakan berbagai tugas sekolah dengan memanfaatkan teknologi digital dan platform pembelajaran online.</p>
+        <div class="mt-4 flex flex-wrap gap-2"><span class="px-2 py-1 bg-purple-50 text-purple-400 rounded text-xs">Digital</span> <span class="px-2 py-1 bg-purple-50 text-purple-400 rounded text-xs">Online Learning</span>
+        </div>
+       </div>
+      </div><!-- Project 2 -->
+      <div class="bg-white/70 backdrop-blur-sm rounded-2xl overflow-hidden shadow-lg shadow-purple-100/30 border border-purple-100 card-hover">
+       <div class="h-40 bg-gradient-to-br from-purple-300 to-purple-400 flex items-center justify-center"><span class="text-6xl">📚</span>
+       </div>
+       <div class="p-6"><span class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-xs font-medium">2024-2026</span>
+        <h3 class="font-display text-xl font-semibold text-purple-800 mt-3">Proyek Pembelajaran di Sekolah</h3>
+        <p class="text-purple-500 mt-2 text-sm">Berpartisipasi aktif dalam berbagai proyek pembelajaran kolaboratif dan kegiatan akademik di sekolah.</p>
+        <div class="mt-4 flex flex-wrap gap-2"><span class="px-2 py-1 bg-purple-50 text-purple-400 rounded text-xs">Project Based</span> <span class="px-2 py-1 bg-purple-50 text-purple-400 rounded text-xs">Collaboration</span>
+        </div>
+       </div>
+      </div>
+     </div><!-- Achievements Note -->
+     <div class="mt-8 bg-gradient-to-r from-purple-100 to-purple-50 rounded-2xl p-6 border border-purple-200">
+      <div class="flex items-start gap-4"><span class="text-3xl">🌱</span>
+       <div>
+        <h4 class="font-display text-lg font-semibold text-purple-800">Dalam Proses Pengembangan</h4>
+        <p class="text-purple-500 mt-1">Saya terus belajar dan mengembangkan diri. Prestasi dan sertifikasi akan ditambahkan seiring berjalannya waktu.</p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Contact Section -->
+   <section id="contact" class="py-20 px-6">
+    <div class="max-w-4xl mx-auto">
+     <div class="text-center mb-12"><span class="text-purple-400 font-medium tracking-wider uppercase text-sm">Hubungi Saya</span>
+      <h2 class="font-display text-3xl md:text-4xl font-semibold text-purple-800 mt-2">Contact</h2>
+      <div class="w-20 h-1 bg-gradient-to-r from-purple-400 to-purple-300 mx-auto mt-4 rounded-full"></div>
+     </div>
+     <div class="bg-white/70 backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-xl shadow-purple-100/50 border border-purple-100">
+      <div class="text-center mb-8">
+       <p class="text-purple-600 text-lg">Tertarik untuk berkolaborasi atau ingin bertanya? Jangan ragu untuk menghubungi saya!</p>
+      </div>
+      <div class="flex flex-col items-center gap-6"><!-- Email Card --> <a href="mailto:nadyaaryanii99@gmail.com" class="w-full max-w-md bg-gradient-to-r from-purple-500 to-purple-400 rounded-2xl p-6 text-white shadow-lg shadow-purple-300/50 hover:shadow-purple-400/50 transition-all hover:scale-105">
+        <div class="flex items-center gap-4">
+         <div class="w-14 h-14 bg-white/20 rounded-xl flex items-center justify-center"><span class="text-3xl">✉️</span>
+         </div>
+         <div>
+          <p class="text-purple-100 text-sm font-medium">Email</p>
+          <p id="contact-email" class="text-lg font-semibold">nadyaaryanii99@gmail.com</p>
+         </div>
+        </div></a> <!-- Additional Info -->
+       <div class="flex flex-wrap justify-center gap-4 mt-4">
+        <div class="flex items-center gap-2 px-4 py-2 bg-purple-100 rounded-full"><span>📍</span> <span class="text-purple-600 text-sm font-medium">Subang, Indonesia</span>
+        </div>
+        <div class="flex items-cent
